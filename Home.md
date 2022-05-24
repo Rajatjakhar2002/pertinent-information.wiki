@@ -3,7 +3,7 @@
 |SI.No|components used|working principle|links|
 |-----|---------------|-----------------|-----|
 |1.|Arduino compatible, Support RF, Bluetooth, Wi-fi, GPS modules, Two no’s of Ultrasonic Sensor interfacing port, On board Light sensor (LDR), On board Temperature sensor (LM35), On board Buzzer for alarm, 20 Pin Expansion connector for external interface, On board Motor Driver, 2 no’s of DC motor with wheel |Pantech Gesture Recognition kit could be used for Hand Position Tracking in three dimensions (x, y, z) and Hand Gesture Recognition based on a stochastic Hidden Markov Model (HMM).|https://www.pantechsolutions.net/gesture-controlled-robot|
-|2.|Wi-Fi Shield (Wi-Fly GSX), Motor Driver (L293D), Micro-Controller (Arduino-Duemilanove), DC Motor |jijoij|hji|
+|2.|Wi-Fi Shield (Wi-Fly GSX), Motor Driver (L293D), Micro-Controller (Arduino-Duemilanove), DC Motor |Image frame is taken as an input and processed using Image Processing. Processed image is then used to extract the gesture command. This gesture command can have one of the four possible commands as specified. From this generated gesture command, signal is generated to pass the given command to the robot.|https://www.researchgate.net/publication/349669489_Gesture_control_robot|
 
 
 
